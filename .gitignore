@@ -1,0 +1,22 @@
+# --- Symfony ---
+/.env
+/.env.local
+/.env.local.php
+/.env.*.local
+/.env.test
+/.env.bak*
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/var/
+/vendor/
+/.phpunit.result.cache
+/phpunit.xml
+.web-server-pid
+*.bak
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+.idea/
+.vscode/
